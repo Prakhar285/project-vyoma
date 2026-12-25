@@ -5,3 +5,5 @@ streamlit
 plotly
 requests
 joblib
+typing
+pathlib
