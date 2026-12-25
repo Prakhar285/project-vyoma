@@ -1,6 +1,5 @@
 import numpy as np
 
-
 def compute_ndwi(tile: np.ndarray) -> np.ndarray:
     """Compute NDWI = (Green - NIR) / (Green + NIR + 1e-6), clipped to [-1, 1]."""
     green = tile[:, :, 0]
@@ -9,7 +8,6 @@ def compute_ndwi(tile: np.ndarray) -> np.ndarray:
     ndwi = np.clip((green - nir) / (green + nir + 1e-6), -1.0, 1.0)
     return ndwi
 
-
 def compute_nbr(tile: np.ndarray) -> np.ndarray:
     """Compute NBR = (NIR - SWIR) / (NIR + SWIR + 1e-6), clipped to [-1, 1]."""
     nir = tile[:, :, 1]
@@ -17,7 +15,6 @@ def compute_nbr(tile: np.ndarray) -> np.ndarray:
 
     nbr = np.clip((nir - swir) / (nir + swir + 1e-6), -1.0, 1.0)
     return nbr
-
 
 def analyze_change(
     pre_path: str,
@@ -28,7 +25,6 @@ def analyze_change(
 ) -> dict:
     """
     Compare pre- and post-disaster satellite tiles and quantify affected area.
-    Matches the Dev 1 <-> Dev 2 data contract.
     """
     pre_tile = np.load(pre_path)
     post_tile = np.load(post_path)

@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.8675,
+  "critical_recall": 0.8111,
+  "high_recall": 0.785,
+  "feature_importances": {
+    "rainfall": 0.1889,
+    "wind": 0.1488,
+    "temp": 0.0791,
+    "humidity": 0.0805,
+    "frp": 0.2,
+    "spectral_delta": 0.3027
+  }
+}
