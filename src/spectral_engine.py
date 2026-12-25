@@ -74,8 +74,8 @@ def analyze_change(
     }
 
 
-if __name__ == "__main__":
-    flood_res = analyze_change(
+#if __name__ == "__main__":
+flood_res = analyze_change(
         "data/tiles/flood_pre.npy",
         "data/tiles/flood_post.npy",
         "flood",
