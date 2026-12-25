@@ -42,7 +42,7 @@ def predict_risk(features_dict: dict) -> dict:
     risk_level = model.classes_[best_idx]
     probability = probs[best_idx]
 
-    # TODO 4: Build top_factors mapping each feature name in FEATURE_COLS to its
+    # Build top_factors mapping each feature name in FEATURE_COLS to its
     # rounded importance score (4 decimals), sorted from highest to lowest importance
     # Hint: dict(sorted(..., key=lambda item: item[1], reverse=True))
     raw_factors = {col : round(float(score),4) for col, score in zip(FEATURE_COLS, model.feature_importances_)}
